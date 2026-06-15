@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .row {
+            background-color: rgba(93, 144, 255, 0.889);
+            border: 1px solid black;
+        }
+        .col {
+            background-color: rgb(82, 114, 241);
+            border: 1px solid black;
+        }
+        .container {
+            background-color:aqua;
+            padding:20px;
+            border: 1px solid black;            
+        }
+    </style>
+</head>
+<body>
+    <h1> welcome to flipkart</h1>
+
+    <div class="row" id="name1">you will get here everything that you need for your daily life</div>
+    <br>
+    <span class="col" id =name2> complete your registration first</span>
+    <br>
+    <br>
+    <div class="container">
+        <form action="" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="e.g Rahul">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="e.g abc@gmail.com">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="create your own password">
+            <select name="cities">
+                <option value="raipur">Raipur</option>
+                <option value="delhi">Delhi</option>
+                <option value="mumbai">Mumbai</option>
+            </select>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
